@@ -1,0 +1,17 @@
+# Ignore virtual environment
+venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore model weights (too large for GitHub usually)
+*.pth
+*.pt
+
+# Ignore OS / IDE files
+.DS_Store
+Thumbs.db
+*.log
